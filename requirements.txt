@@ -1,0 +1,4 @@
+# 已有 GPU 环境应优先保留匹配驱动的 torch / torchvision。
+-r 01_data_collection/requirements.txt
+torch>=2.2
+torchvision>=0.17

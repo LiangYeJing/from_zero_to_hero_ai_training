@@ -1,0 +1,13 @@
+dataset: imdb
+task: character_level_sentiment_classification
+train: ../01_data_collection/data/processed/processed/imdb/train.jsonl
+test: ../01_data_collection/data/processed/processed/imdb/test.jsonl
+models: [rnn, lstm, gru]
+max_length: 512
+embedding_dim: 64
+hidden_size: 128
+batch_size: 64
+epochs: 5
+learning_rate: 0.001
+validation_ratio: 0.1
+seed: 42

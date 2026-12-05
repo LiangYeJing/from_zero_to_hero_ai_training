@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "from-zero-to-hero-data-pipeline"
+version = "0.6.0"
+description = "A modular, extensible data collection and preparation pipeline."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+huggingface = ["datasets>=3.0", "huggingface_hub>=2.0", "httpx2[socks]"]
+storage = ["pyarrow>=17", "Pillow>=10", "PyYAML>=6"]
+inspection = ["numpy>=2.0", "pandas>=2.2", "matplotlib>=3.9", "Pillow>=10"]
+all = [
+    "datasets>=3.0",
+    "huggingface_hub>=2.0",
+    "httpx2[socks]",
+    "pyarrow>=17",
+    "Pillow>=10",
+    "PyYAML>=6",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["data_pipeline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

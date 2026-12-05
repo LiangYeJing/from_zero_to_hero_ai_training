@@ -1,0 +1,108 @@
+datasets:
+  # Dataset cards: https://huggingface.co/datasets/stanfordnlp/imdb
+  imdb:
+    modality: text
+    dataset_id: stanfordnlp/imdb
+    config_name: null
+    text_column: text
+    label_column: label
+    task: sentiment_classification
+    license: see_dataset_card
+    enabled: true
+  rotten_tomatoes:
+    modality: text
+    dataset_id: cornell-movie-review-data/rotten_tomatoes
+    config_name: null
+    text_column: text
+    label_column: label
+    task: sentiment_classification
+    license: see_dataset_card
+    enabled: true
+  sst2:
+    modality: text
+    dataset_id: nyu-mll/glue
+    config_name: sst2
+    text_column: sentence
+    label_column: label
+    task: sentiment_classification
+    license: see_dataset_card
+    enabled: true
+  ag_news:
+    modality: text
+    dataset_id: fancyzhx/ag_news
+    config_name: null
+    text_column: text
+    label_column: label
+    task: topic_classification
+    license: see_dataset_card
+    enabled: true
+  yelp_review_full:
+    modality: text
+    dataset_id: Yelp/yelp_review_full
+    config_name: null
+    text_column: text
+    label_column: label
+    task: review_classification
+    license: see_dataset_card
+    enabled: true
+  wikitext2:
+    modality: text
+    dataset_id: Salesforce/wikitext
+    config_name: wikitext-2-raw-v1
+    text_column: text
+    label_column: null
+    task: language_modeling_corpus
+    license: see_dataset_card
+    enabled: true
+  # Dataset card: https://huggingface.co/datasets/p2pfl/CIFAR10 (MIT)
+  cifar10:
+    modality: image
+    dataset_id: p2pfl/CIFAR10
+    config_name: null
+    image_column: image
+    label_column: label
+    class_names: [airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck]
+    task: image_classification
+    license: MIT
+    enabled: true
+  # Dataset card: https://huggingface.co/datasets/thuml/Time-Series-Library (CC-BY-4.0)
+  weather:
+    modality: timeseries
+    dataset_id: thuml/Time-Series-Library
+    config_name: weather
+    time_column: date
+    task: multivariate_forecasting
+    license: CC-BY-4.0
+    enabled: true
+  etth1:
+    modality: timeseries
+    dataset_id: thuml/Time-Series-Library
+    config_name: ETTh1
+    time_column: date
+    task: multivariate_forecasting
+    license: CC-BY-4.0
+    enabled: true
+  etth2:
+    modality: timeseries
+    dataset_id: thuml/Time-Series-Library
+    config_name: ETTh2
+    time_column: date
+    task: multivariate_forecasting
+    license: CC-BY-4.0
+    enabled: true
+  ettm1:
+    modality: timeseries
+    dataset_id: thuml/Time-Series-Library
+    config_name: ETTm1
+    time_column: date
+    task: multivariate_forecasting
+    license: CC-BY-4.0
+    enabled: true
+  ettm2:
+    modality: timeseries
+    dataset_id: thuml/Time-Series-Library
+    config_name: ETTm2
+    time_column: date
+    task: multivariate_forecasting
+    license: CC-BY-4.0
+    enabled: true

@@ -1,0 +1,11 @@
+dataset: weather
+data_dir: ../01_data_collection/data/processed/processed/weather
+task: next_step_multivariate_forecasting
+window_size: 24
+horizon: 1
+models: [rnn, lstm, gru, mlp]
+hidden_size: 64
+batch_size: 64
+epochs: 20
+learning_rate: 0.001
+seed: 42
